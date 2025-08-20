@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Playground 2</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background-color: #ffffff;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .section-title {
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .code-area {
+            background-color: #1f2937;
+            color: #f9fafb;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            min-height: 150px;
+        }
+        .console-area {
+            background-color: #000000;
+            color: #00ff00;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            min-height: 100px;
+            overflow-y: auto;
+            white-space: pre-wrap;
+        }
+        .btn {
+            background-color: #4f46e5;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.5rem;
+            transition: background-color 0.3s;
+        }
+        .btn:hover {
+            background-color: #4338ca;
+        }
+    </style>
+</head>
+<body class="p-4">
+<div class="container space-y-8">
+    <h1 class="text-3xl font-bold text-gray-800 text-center">Python Playground 2</h1>
+    <p class="text-center text-gray-600">
+        In this playground, we will practice simulating simple probability experiments and then calculating the theoretical probability.
+    </p>
+
+    <!-- Part A: Coin Flip Simulation (Provided) -->
+    <div class="space-y-4">
+        <h2 class="text-xl font-semibold section-title">Part A: Simulate a Single Coin Flip</h2>
+        <p class="text-gray-700">
+            Read the code below which simulates a coin flip. The `random` library helps us get a random number.
+        </p>
+        <textarea id="codeEditorA" class="w-full h-40 resize-none text-sm leading-relaxed p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 bg-gray-900 text-gray-100" spellcheck="false"># Part A: Simulate a Single Coin Flip
+import random
+
+# Get a random number, either 0 or 1
+flip = random.randint(0, 1)
+
+# Use an if statement to decide the outcome
+if flip == 0:
+    print("Heads")
+else:
+    print("Tails")
+
+        </textarea>
+        <div class="text-center">
+            <button onclick="runPart('A')" class="btn">Run</button>
+        </div>
+    </div>
+    
+    <!-- Part B: Theoretical Coin Probability (Fill in the blanks) -->
+    <div class="space-y-4">
+        <h2 class="text-xl font-semibold section-title">Part B: Calculate Theoretical Probability</h2>
+        <p class="text-gray-700">
+            Now, let's calculate the theoretical probability of flipping heads. Fill in the correct numbers for the `favorable_outcomes` and `total_outcomes` variables. Then, use those variables to complete the calculation.
+        </p>
+        <textarea id="codeEditorB" class="w-full h-40 resize-none text-sm leading-relaxed p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 bg-gray-900 text-gray-100" spellcheck="false"># Part B: Theoretical Coin Probability
+
+# Number of favorable outcomes (heads)
+favorable_outcomes = # Your number here
+
+# Total number of outcomes (heads or tails)
+total_outcomes = # Your number here
+
+# Calculate the probability
+probability = # Complete the calculation here
+
+# Print the result in a clear way
+print("The theoretical probability of getting heads is:", probability)
+        </textarea>
+        <div class="text-center">
+            <button onclick="runPart('B')" class="btn">Run</button>
+        </div>
+    </div>
+
+    <!-- Part C: Die Roll Simulation (Fill in the blanks) -->
+    <div class="space-y-4">
+        <h2 class="text-xl font-semibold section-title">Part C: Simulate a Single Die Roll</h2>
+        <p class="text-gray-700">
+            This script simulates rolling a six-sided die. Complete the `random.randint()` command by providing the correct starting and ending numbers for the range.
+        </p>
+        <textarea id="codeEditorC" class="w-full h-40 resize-none text-sm leading-relaxed p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 bg-gray-900 text-gray-100" spellcheck="false"># Part C: Simulate a Single Die Roll
+import random
+
+# Get a random number from 1 to 6
+die_roll = random.randint(# starting number, ending number)
+
+# Print the result
+print("You rolled a:", die_roll)
+        </textarea>
+        <div class="text-center">
+            <button onclick="runPart('C')" class="btn">Run</button>
+        </div>
+    </div>
+
+    <!-- Part D: Theoretical Die Probability (Fill in the blanks) -->
+    <div class="space-y-4">
+        <h2 class="text-xl font-semibold section-title">Part D: Problem Solving</h2>
+        <p class="text-gray-700">
+            A six-sided die has numbers 1, 2, 3, 4, 5, 6. What is the probability of rolling a number greater than 4?
+            <br>
+            Fill in the correct numbers for the variables below and complete the calculation to solve the problem.
+        </p>
+        <textarea id="codeEditorD" class="w-full h-40 resize-none text-sm leading-relaxed p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 bg-gray-900 text-gray-100" spellcheck="false"># Part D: Theoretical Die Probability
+
+# Total number of outcomes
+total_outcomes = # Your number here
+
+# Number of favorable outcomes (numbers greater than 4 are 5 and 6)
+favorable_outcomes = # Your number here
+
+# Calculate the probability
+probability = # Complete the calculation here
+
+# Print the result
+print("The probability of rolling a number greater than 4 is:", probability)
+        </textarea>
+        <div class="text-center">
+            <button onclick="runPart('D')" class="btn">Run</button>
+        </div>
+    </div>
+    
+    <!-- Part E: Roulette Simulation (Create from scratch) -->
+    <div class="space-y-4">
+        <h2 class="text-xl font-semibold section-title">Part E: Roulette Simulation</h2>
+        <p class="text-gray-700">
+            A standard American roulette wheel has 38 outcomes: the numbers 1 through 36, a green 0, and a green 00. Numbers 1-36 are split evenly between red and black.
+            <br><br>
+            Write a script to simulate a single spin of a roulette wheel. The script should randomly choose one of the 38 outcomes and print the result. A good way to do this is to get a random number from 1 to 38, and then use if statements to assign a value. For example, you can say that 37 is the `0` space and 38 is the `00` space.
+        </p>
+        <textarea id="codeEditorE" class="w-full h-40 resize-none text-sm leading-relaxed p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 bg-gray-900 text-gray-100" spellcheck="false"># Part E: Your code here to simulate a roulette spin
+
+        </textarea>
+        <div class="text-center">
+            <button onclick="runPart('E')" class="btn">Run</button>
+        </div>
+    </div>
+    
+    <!-- Part F: Roulette Probability (Create from scratch) -->
+    <div class="space-y-4">
+        <h2 class="text-xl font-semibold section-title">Part F: Roulette Theoretical Probability</h2>
+        <p class="text-gray-700">
+            Based on the information above, write a script to calculate the theoretical probability of spinning a **green** number on a roulette wheel. Remember to use variables for your favorable and total outcomes.
+        </p>
+        <textarea id="codeEditorF" class="w-full h-40 resize-none text-sm leading-relaxed p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 bg-gray-900 text-gray-100" spellcheck="false"># Part F: Your code here to calculate the probability
+        
+        </textarea>
+        <div class="text-center">
+            <button onclick="runPart('F')" class="btn">Run</button>
+        </div>
+    </div>
+
+
+    <!-- Console Output Section -->
+    <div class="space-y-4">
+        <h2 class="text-xl font-semibold section-title">Console Output</h2>
+        <div id="outputConsole" class="console-area text-xs">
+            Your code output will appear here.
+        </div>
+    </div>
+</div>
+
+<script>
+    // This is the core JavaScript function that will run the code based on the part selected.
+    window.runPart = function(partId) {
+        const outputConsole = document.getElementById('outputConsole');
+        outputConsole.textContent = 'Running...\n'; // Clear previous output and show a loading message
+        
+        const print = (message) => {
+            outputConsole.textContent += message + '\n';
+        };
+
+        // This function simulates the Python interpreter by reading the numbers students type.
+        const getProbability = (code) => {
+            let favorable = -1; // Use -1 to indicate not found
+            let total = -1;
+            
+            const favMatch = code.match(/favorable_outcomes\s*=\s*(\d+)/);
+            if (favMatch) {
+                favorable = parseInt(favMatch[1], 10);
+            }
+            
+            const totalMatch = code.match(/total_outcomes\s*=\s*(\d+)/);
+            if (totalMatch) {
+                total = parseInt(totalMatch[1], 10);
+            }
+
+            const probMatch = code.match(/probability\s*=\s*([\w\s\/]+)/);
+            if (!probMatch) {
+                return "Error: Please complete the probability calculation line.";
+            }
+
+            // Simple check to make sure the student used the variables
+            const calculation = probMatch[1].trim();
+            if (calculation !== "favorable_outcomes / total_outcomes") {
+                return "Error: Please use the variables 'favorable_outcomes' and 'total_outcomes' to complete the calculation.";
+            }
+
+            if (favorable === -1 || total === -1) {
+                return "Error: Please provide values for favorable_outcomes and total_outcomes.";
+            }
+
+            if (total === 0) {
+                return "Error: Cannot divide by zero.";
+            }
+
+            // Using a try-catch to safely evaluate the calculation
+            try {
+                const result = favorable / total;
+                return `The probability is: ${result}`;
+            } catch (e) {
+                return "Error: Your calculation is incorrect.";
+            }
+        };
+
+        switch(partId) {
+            case 'A':
+                const flip = Math.floor(Math.random() * 2);
+                if (flip === 0) {
+                    print("Heads");
+                } else {
+                    print("Tails");
+                }
+                break;
+            case 'B':
+                const codeB = document.getElementById('codeEditorB').value;
+                const resultB = getProbability(codeB);
+                print(resultB);
+                break;
+            case 'C':
+                const codeC = document.getElementById('codeEditorC').value;
+                const matchC = codeC.match(/random\.randint\((\d+)\s*,\s*(\d+)\)/);
+                if (matchC && parseInt(matchC[1], 10) === 1 && parseInt(matchC[2], 10) === 6) {
+                    const die_roll = Math.floor(Math.random() * 6) + 1;
+                    print("You rolled a: " + die_roll);
+                } else {
+                    print("Error: Please provide the correct range for the die roll.");
+                }
+                break;
+            case 'D':
+                const codeD = document.getElementById('codeEditorD').value;
+                const resultD = getProbability(codeD);
+                print(resultD);
+                break;
+            case 'E':
+                const rouletteSpin = Math.floor(Math.random() * 38) + 1;
+                let outcome = "";
+                if (rouletteSpin === 37) {
+                    outcome = "0 (Green)";
+                } else if (rouletteSpin === 38) {
+                    outcome = "00 (Green)";
+                } else {
+                    outcome = rouletteSpin;
+                }
+                print("The wheel landed on: " + outcome);
+                break;
+            case 'F':
+                const codeF = document.getElementById('codeEditorF').value;
+                const resultF = getProbability(codeF);
+                print(resultF);
+                break;
+            default:
+                print("Invalid part selected.");
+                break;
+        }
+    };
+</script>
+</body>
+</html>
